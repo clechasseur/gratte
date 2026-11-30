@@ -32,5 +32,5 @@ syn = "3.0.6"
 
 # Dev dependencies:
 clap = "4.6.7"
-enum_variant_type = "=0.2.0"
+enum_variant_type = "=0.4.0"
 structopt = "0.3.26"
